@@ -30,6 +30,11 @@
     
 ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=taeseonYoo&theme=monokai&show_icons=true)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=taeseonYoo&layout=compact&theme=monokai)
-
+</div>
+<div align= "center">
+  <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> Algorithm </h2>
+  
+[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=jkl0642)](https://solved.ac/jkl0642/)
+</div>
 <br>
 
